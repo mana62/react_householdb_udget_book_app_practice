@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: "M PLUS 1", sans-serif;
+  background-color: #fff2f2;
+}
+
+/* 全体コンテナ */
+.card1 {
+  max-width: 1000px;
+  margin: 60px auto;
+  background-color: #fff1fc;
+  padding: 50px 60px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(94, 89, 89, 0.1);
+  text-align: left;
+  color: rgb(78, 74, 74);
+}
+
+.card2 {
+  max-width: 1000px;
+    min-height: auto;
+    margin: 60px auto;
+    background-color: #faede3;
+    padding: 50px 60px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(94, 89, 89, 0.1);
+    text-align: left;
+    color: rgb(78, 74, 74);
+}
+
+/* 日付と残高表示 */
+.body>div:first-child {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  font-weight: 400;
+}

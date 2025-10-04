@@ -1,0 +1,27 @@
+.balance {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: rgb(202, 221, 255);
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: 400;
+}
+
+.text {
+    margin: 0 40px;
+}
+
+.amount {
+    color: #3b8bf3;
+}
+
+.income {
+    color: #2ecc71;
+}
+
+.expense {
+    color: #ff6b6b;
+}
